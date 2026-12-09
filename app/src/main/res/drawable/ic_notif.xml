@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ícone da notificação: o G do Gênesis (o Android pinta de branco) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:fillColor="#FFFFFFFF" android:pathData="M19.071,4.929A10,10 0 1,0 22,12L22,10.671L14.312,10.671L14.312,13.329L19.22,13.329A7.341,7.341 0 1,1 17.191,6.809Z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M12,12m-1.618,0a1.618,1.618 0 1,0 3.236,0a1.618,1.618 0 1,0 -3.236,0" />
+</vector>

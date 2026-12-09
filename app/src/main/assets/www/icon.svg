@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-320 -320 640 640">
+<defs><radialGradient id="bg"><stop offset="0" stop-color="#0b1a3a"/><stop offset="1" stop-color="#03050f"/></radialGradient>
+<radialGradient id="halo"><stop offset=".13" stop-color="rgba(63,216,255,.32)"/><stop offset="1" stop-color="rgba(63,216,255,0)"/></radialGradient>
+<filter id="gc" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="gp" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect x="-320" y="-320" width="640" height="640" rx="120" fill="url(#bg)"/>
+<circle r="295" fill="url(#halo)"/>
+<circle r="262" fill="none" stroke="#8f52ff" stroke-width="18" filter="url(#gp)"/>
+<circle r="228" fill="none" stroke="rgba(91,230,255,.85)" stroke-width="5" filter="url(#gc)"/>
+<path d="M-51.8,-222.0A228,228 0 0,1 113.4,-197.8" fill="none" stroke="#8ff6ff" stroke-width="10"/>
+<path d="M122.33,-122.33A173,173 0 1,0 173,0L173,-23L40,-23L40,23L124.90,23A127,127 0 1,1 89.80,-89.80Z" fill="#5be6ff" filter="url(#gc)"/>
+<circle r="28" fill="#f4feff" filter="url(#gc)"/>
+</svg>
